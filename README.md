@@ -12,6 +12,6 @@ I help companies refine the iron of their current-state data into the gold of th
 
 **Stack** — Production multi-agent systems (LangGraph, CrewAI, AutoGen) · frontier + open-source models (OpenAI, Claude, local model fleets) · deep RAG, vector & hybrid-search architectures · Azure + AWS · FastAPI → React/Vite · MLOps discipline and responsible-AI defaults from line one.
 
-**Connect** — [agenticalchemists.com](https://agenticalchemists.com) · [LinkedIn](https://www.linkedin.com/in/peterflaming) · hello@agenticalchemists.com · The Woodlands, TX
+**Connect** — [agenticalchemists.com](https://agenticalchemists.com) · [LinkedIn](https://www.linkedin.com/in/peterflaming) · [ORCID](https://orcid.org/0009-0008-0327-7837) · hello@agenticalchemists.com · The Woodlands, TX
 
 *Building in private with select early partners — request access at [agenticalchemists.com](https://agenticalchemists.com).*
